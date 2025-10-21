@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="add_task">Ajouter une tâche</string>
+    <string name="btn_add">Ajouter</string>
+    <string name="del">Supprimer</string>
+    <string name="task_title">Titre de la tâche</string>
+</resources>
